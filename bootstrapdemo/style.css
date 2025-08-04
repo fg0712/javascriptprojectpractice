@@ -1,0 +1,27 @@
+*{
+    margin: 0;
+    padding: ;
+}
+img{
+    width: 100%;
+}
+.blueBg{
+    background-color:blue;
+    color: white;
+    font-size: 48px;
+}
+.missing{
+    background-color: red;
+    font-size: 25px;
+}
+.vedio{
+    display: flex;
+    padding: 12px;
+    justify-content: space-between;
+}
+@media(min-width:992px){
+    .missing p{
+        font-size: 45px;
+
+    }
+}
